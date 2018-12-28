@@ -11,5 +11,6 @@
        Example h1 with id test - h1#test then presstab
     - Any element with some class
        Example div with class test - div.test then press tab
-    
+    -Any element repeated many times
+      Example li 5 times - li*5 then press tab
 </pre>
