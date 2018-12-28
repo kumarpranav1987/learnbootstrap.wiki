@@ -9,5 +9,7 @@
     -Basic HTML : Type ! and then press Tab
     -Any element with some id
        Example h1 with id test - h1#test then presstab
-
+    - Any element with some class
+       Example div with class test - div.test then press tab
+    
 </pre>
