@@ -1,6 +1,7 @@
 ### Editor  
-* Visual Studio Code  
+
 <pre>
+    Visual Studio Code  
      -Plugins  
          -Emitor  
          -Live Server
