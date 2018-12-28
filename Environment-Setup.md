@@ -5,4 +5,5 @@
      -Plugins  
          -Emitor  
          -Live Server
+         -Prettier
 </pre>
